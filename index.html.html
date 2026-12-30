@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mechanical engineering portfolio</title>
+<meta name="claude:search" content="A one-page mechanical engineering portfolio template with placeholder projects, skills, experience and contact details. Styled like an engineering drawing sheet with a title block.">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500&family=Barlow+Condensed:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;color-scheme:light;--bg:#eef1f3;--ink:#17222d;--mute:#4d5d6b;--line:#17222d;--accent:#1f55a5;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#14202c;--ink:#e6edf2;--mute:#a7b8c6;--line:#8fa6ba;--accent:#8cc0ff}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#14202c;--ink:#e6edf2;--mute:#a7b8c6;--line:#8fa6ba;--accent:#8cc0ff}
+*{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Barlow,system-ui,sans-serif}
+.sheet{max-width:960px;margin:16px auto;border:2px solid var(--line);width:calc(100% - 24px)}
+nav,section,header{padding:28px clamp(18px,5vw,48px);border-bottom:1px solid var(--line)}
+nav{display:flex;gap:24px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+a{color:var(--accent)}
+h1,h2,h3{font-family:"Barlow Condensed",sans-serif;line-height:1.05;margin:0 0 12px}
+h1{font-size:clamp(52px,11vw,104px)}
+h2{font-size:36px}h3{font-size:25px}
+p{margin:0 0 12px;max-width:62ch}
+.block{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));border-bottom:1px solid var(--line)}
+.block div{padding:12px 18px;outline:1px solid var(--line)}
+.block span{display:block;color:var(--mute);font-size:14px}
+article{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;padding:24px 0;border-top:1px solid var(--line)}
+.fig{aspect-ratio:4/3;border:1px dashed var(--line);display:grid;place-items:center;color:var(--mute);text-align:center;padding:12px}
+footer{padding:28px clamp(18px,5vw,48px)}
+</style>
+</head>
+<body>
+<main class="sheet">
+<nav><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+<header>
+<h1>Your Name</h1>
+<p>Mechanical engineer who designs, analyzes and builds hardware. Replace this with one or two sentences on the problems you like to solve.</p>
+</header>
+<div class="block">
+<div><span>Focus</span>Product design</div>
+<div><span>School</span>Your university</div>
+<div><span>Location</span>Your city</div>
+<div><span>Status</span>Open to opportunities</div>
+</div>
+<section id="projects">
+<h2>Projects</h2>
+<article><div class="fig">Photo or CAD render</div><div><h3>Gearbox design</h3><p>Sample project. Describe the goal, your role and the constraints.</p><p>Add the tools you used and a measured result, such as weight saved or load tested.</p></div></article>
+<article><div class="fig">Photo or FEA plot</div><div><h3>Bracket stress analysis</h3><p>Sample project. Explain the load case, how you modeled it and what you changed.</p><p>Say how you checked the simulation against hand calculations or testing.</p></div></article>
+<article><div class="fig">Photo of prototype</div><div><h3>Senior capstone</h3><p>Sample project. Say what your team built and which parts were yours.</p><p>Include one thing that failed and how you fixed it.</p></div></article>
+</section>
+<section id="skills">
+<h2>Skills</h2>
+<p>Keep only the ones you really have.</p>
+<p><b>Design:</b> SolidWorks, Fusion 360, GD&amp;T<br><b>Analysis:</b> FEA, MATLAB, hand calculations<br><b>Making:</b> 3D printing, machining, prototyping</p>
+</section>
+<section id="experience">
+<h2>Experience</h2>
+<h3>Job title, company</h3>
+<p>Dates. What you were responsible for and what changed because of your work.</p>
+</section>
+<footer id="contact">
+<h2>Contact</h2>
+<p>Email: you@example.com<br>LinkedIn: your profile address<br>Resume: add a link here</p>
+</footer>
+</main>
+</body>
+</html>
